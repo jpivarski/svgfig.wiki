@@ -1,0 +1,23 @@
+#summary Example Gallery
+#labels Version1
+
+_(This page applies only to the 1.x branch of SVGFig.)_
+
+== Search examples ==
+
+[http://code.google.com/p/svgfig/w/list?q=label:Example Click here] to search examples.
+
+== Want to add an example? ==
+
+[mailto:jpivarski@gmail.com E-mail me!]  If you want to add a lot of examples, I can make you a project member (to have access to the wiki).
+
+= Example Gallery =
+
+|| [http://code.google.com/p/svgfig/wiki/SVGFigLogo http://svgfig.googlecode.com/svn/wiki/svgfig_logo.png] ||
+|| [SVGFigLogo SVGFig logo] ||
+
+|| [http://code.google.com/p/svgfig/wiki/ExamplePoincare http://svgfig.googlecode.com/svn/wiki/ExamplePoincare.png] ||
+|| [ExamplePoincare Square on the Poincaré disk] ||
+
+|| [http://code.google.com/p/svgfig/wiki/ExampleRadialPlot http://svgfig.googlecode.com/svn/wiki/ExampleRadialPlot.png] ||
+|| [ExampleRadialPlot A radial (or polar) plot] ||
